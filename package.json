@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "description": "Static Pages site for oranj.com.au",
   "scripts": {
-    "deploy": "wrangler pages deploy . --project-name=oranj",
-    "deploy:pages": "wrangler pages deploy . --project-name=oranj"
+    "deploy": "wrangler pages deploy public --project-name=oranj --branch=main",
+    "deploy:pages": "wrangler pages deploy public --project-name=oranj --branch=main"
   },
   "devDependencies": {
     "wrangler": "4.67.0"

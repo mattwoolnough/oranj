@@ -10,12 +10,12 @@ Static holding site for `oranj.com.au`, including:
 This project is a **Cloudflare Pages** static site.
 
 - Build command: *(leave empty)* or `npm run deploy:pages` for manual Wrangler deployments
-- Build output directory: `.`
+- Build output directory: `public`
 
 If using a deploy command, use:
 
 ```bash
-npx wrangler pages deploy . --project-name=oranj
+npx wrangler pages deploy public --project-name=oranj --branch=main
 ```
 
 Do **not** use `wrangler deploy` (that is a Workers command).
